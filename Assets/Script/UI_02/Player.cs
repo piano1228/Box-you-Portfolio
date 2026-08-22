@@ -1,0 +1,61 @@
+using UnityEngine;
+
+public class Player : MonoBehaviour
+{
+    [SerializeField] private Rigidbody2D _rb;
+    [SerializeField] private float _moveSpeed;
+
+    [SerializeField] private float jumpForce = 10.0f;
+
+    [SerializeField] private Transform groundChecker;
+
+    [SerializeField] private float checkerRadius = 0.1f;
+
+    [SerializeField] private LayerMask groundLayer;
+
+    private bool isGrounded;
+    private void Start()
+    {
+        _rb = GetComponent<Rigidbody2D>();
+    }
+    private void Update()
+    {
+        Walk();
+        Jump();
+    }
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    private void Walk()
+    {
+        float direction = Input.GetAxisRaw("Horizontal");
+
+        _rb.linearVelocityX = direction * _moveSpeed;
+
+       /* if (direction > 0)
+        {
+            sr.flipX = false;
+        }
+        else if (direction < 0)
+        {
+            sr.flipX = true;
+        }*/
+    }
+
+    private void Jump()
+    {
+
+        if (Physics2D.OverlapCircle(groundChecker.position, checkerRadius, groundLayer))
+        {
+            isGrounded = true;
+        }
+        else
+        {
+            isGrounded = false;
+        }
+
+        if ((Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.W)) && isGrounded == true)
+        {
+            _rb.linearVelocityY = jumpForce;
+        }
+    }
+
+}
