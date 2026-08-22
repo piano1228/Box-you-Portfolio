@@ -10,6 +10,7 @@ public class Player : MonoBehaviour
     [SerializeField] private Transform groundChecker;
 
     [SerializeField] private float checkerRadius = 0.1f;
+    //[SerializeField] private Vector2 checkerSize = new Vector2(1f, 0.5f);
 
     [SerializeField] private LayerMask groundLayer;
 

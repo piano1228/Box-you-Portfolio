@@ -65,10 +65,12 @@
     <Compile Include="Assets\Script\UI_01\TextAnimation1.cs" />
     <Compile Include="Assets\Script\UI_01\GaugeTextAnimation.cs" />
     <Compile Include="Assets\Script\UI_01\ButtonAnimationOnRollOver2.cs" />
+    <Compile Include="Assets\Script\UI_01\OnClickStart.cs" />
     <Compile Include="Assets\Script\UI_01\ButtonAnimationOnRollOver1.cs" />
     <Compile Include="Assets\Script\UI_01\ButtonAnimationOnRollOver3.cs" />
     <Compile Include="Assets\Script\UI_01\MoveSceneAnimation.cs" />
     <Compile Include="Assets\Script\UI_02\StartMoveSceneAnimation.cs" />
+    <Compile Include="Assets\Script\UI_01\TutorialAnimation.cs" />
     <Compile Include="Assets\Script\UI_02\GoalController.cs" />
     <Compile Include="Assets\Script\ButtonUIEffect.cs" />
     <Compile Include="Assets\Script\UI_02\Player.cs" />

@@ -17,10 +17,6 @@ public class MoveSceneAnimation : MonoBehaviour
         originY = moveSceneImage.rectTransform.sizeDelta.y;
     }*/
 
-    /*public void OnClickNextScene()
-    {
-        NextScene().Forget();
-    }*/
 
     public async UniTask NextScene(string nextSceneName)
     {
