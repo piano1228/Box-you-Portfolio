@@ -66,7 +66,7 @@ public class LoopAnimation : MonoBehaviour
 
             if (isPaused)
             {
-                tweener.Pause();
+                tweener.Pause().Forget();
             }
 
             await scaffold.rectTransform.DOSizeDelta
