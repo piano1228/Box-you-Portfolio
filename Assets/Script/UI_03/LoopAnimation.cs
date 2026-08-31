@@ -11,82 +11,44 @@ public class LoopAnimation : MonoBehaviour
     [SerializeField] private Image scaffold;
     [SerializeField] private BoxCollider2D collider;
 
-    private bool isOpend = false;
-    private bool isPaused = false;
+    private Tweener tweener;
 
   //  [SerializeField] private bool reverse;  //k¬‚Ì“®ì‚Ü‚Ås‚¤‚©‚Ç‚¤‚©‚Ìbool
 
-    [SerializeField] private float before_X = 0;
-    [SerializeField] private float before_Y = 0;
-    [SerializeField] private float after_X = 0;
-    [SerializeField] private float after_Y = 0;
-
+    [SerializeField] private float x = 0;
+    [SerializeField] private float y = 0;
 
     [SerializeField] private float animationSpeed;
-   // [SerializeField] private float interval = 0;
 
 
-    public void OnClickPlayAnimation()
+    private void Start()
     {
-        if (isOpend == false)
-        {
-            isPaused = false;
-            AnimationPlay().Forget();
-        }
+        PlayAnimation();
     }
 
-    public void OnClickPauseAnimation()
+    public void OnClickPlay()
     {
-        if (isOpend == true)
-        {
-            isOpend = false;
-            isPaused = true;
-        }
-
+        Debug.Log("ŒÄ‚Î‚ê‚½‚æ");
+        tweener?.Play();
     }
 
-
-    public async UniTask AnimationPlay()
+    public void OnClickPause()
     {
-        isOpend = true;
+        tweener?.Pause();
+    }
 
-        while (true)
-        { 
-            await scaffold.rectTransform.DOSizeDelta
-                (new Vector2(before_X, before_Y), animationSpeed)
+    public void  PlayAnimation()
+    {
+            tweener = scaffold.rectTransform.DOSizeDelta(new Vector2(x, y), animationSpeed)
                 .SetEase(Ease.OutCubic)
                 .SetLink(gameObject)
                 .OnUpdate(() =>
                 {
                     collider.size = scaffold.rectTransform.sizeDelta;
                 })
+                .SetLoops(-1, LoopType.Yoyo)
+                //.SetAutoKill(false)
                 .Play();
-
-            Tweener tweener = scaffold.rectTransform.DOSizeDelta(new Vector2(before_X, before_Y), animationSpeed);
-
-            if (isPaused)
-            {
-                tweener.Pause().Forget();
-            }
-
-            await scaffold.rectTransform.DOSizeDelta
-                (new Vector2(after_X, after_Y), animationSpeed)
-                .SetEase(Ease.OutCubic)
-                .SetLink(gameObject)
-                .OnUpdate(() =>
-                {
-                    collider.size = scaffold.rectTransform.sizeDelta;
-                })
-                .Play()
-                .AsyncWaitForCompletion();
-
-            Tweener tweener1 = scaffold.rectTransform.DOSizeDelta(new Vector2(after_X, after_Y), animationSpeed);
-
-            if (isPaused)
-            {
-                tweener1.Pause();
-            }
-        }
     }
 }
 
