@@ -75,9 +75,11 @@
     <Compile Include="Assets\Script\UI_02\StartMoveSceneAnimation.cs" />
     <Compile Include="Assets\Script\UI_01\TutorialAnimation.cs" />
     <Compile Include="Assets\Script\UI_02\GoalController.cs" />
+    <Compile Include="Assets\Script\YellowTutorialAnimation.cs" />
     <Compile Include="Assets\Script\ButtonUIEffect.cs" />
     <Compile Include="Assets\Script\UI_05\ChangeColor.cs" />
     <Compile Include="Assets\Script\AudioController.cs" />
+    <Compile Include="Assets\Script\UI_08\YellowCreateAnimation.cs" />
     <Compile Include="Assets\Script\UI_02\Player.cs" />
     <Compile Include="Assets\Script\UI_03\UpDownAnimation.cs" />
     <Compile Include="Assets\Script\UI_05\UIMove.cs" />
