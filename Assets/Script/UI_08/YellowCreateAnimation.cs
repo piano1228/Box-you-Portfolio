@@ -11,8 +11,7 @@ public class YellowCreateAnimation : MonoBehaviour
 
     private bool isOpened = false;
     private bool isOpened1 = false;
-    [SerializeField] private float originX = 0;
-    [SerializeField] private float originY = 2;
+
 
     [SerializeField] private float create_X_1;
     [SerializeField] private float create_Y_1;

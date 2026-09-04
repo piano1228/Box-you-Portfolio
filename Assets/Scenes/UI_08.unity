@@ -5267,8 +5267,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   createImage: {fileID: 1974500359}
   collider: {fileID: 1974500358}
-  originX: 0
-  originY: 2
   create_X_1: 720
   create_Y_1: 2
   create_X_2: 0
@@ -6306,8 +6304,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   createImage: {fileID: 72691325}
   collider: {fileID: 72691324}
-  originX: 0
-  originY: 2
   create_X_1: 240
   create_Y_1: 2
   create_X_2: 0
@@ -7588,8 +7584,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   createImage: {fileID: 213147027}
   collider: {fileID: 213147026}
-  originX: 0
-  originY: 2
   create_X_1: 240
   create_Y_1: 2
   create_X_2: 0
