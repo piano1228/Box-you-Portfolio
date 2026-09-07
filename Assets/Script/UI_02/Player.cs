@@ -5,7 +5,7 @@ public class Player : MonoBehaviour
     [SerializeField] private Rigidbody2D _rb;
     [SerializeField] private float _moveSpeed;
 
-    [SerializeField] private float jumpForce = 10.0f;
+    [SerializeField] public float jumpForce = 10.0f;
 
     [SerializeField] private Transform groundChecker;
 
@@ -15,6 +15,7 @@ public class Player : MonoBehaviour
     [SerializeField] private LayerMask groundLayer;
 
     private bool isGrounded;
+    public bool IsGrounded => isGrounded;
     private void Start()
     {
         _rb = GetComponent<Rigidbody2D>();

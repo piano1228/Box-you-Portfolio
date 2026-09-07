@@ -3437,8 +3437,8 @@ MonoBehaviour:
   afterSprite1: {fileID: 21300000, guid: 302d162a03faa564085ff8ed2c249179, type: 3}
   afterSprite2: {fileID: 21300000, guid: 745d16b738ede594ab5818a459144493, type: 3}
   interval: 0.1
-  isWarped: 0
-  respawn_X_Before: 600
+  isWarped: 1
+  respawn_X_Before: 360
   respawn_Y_Before: -450
   respawn_X_After: -120
   respawn_Y_After: -450
@@ -3848,7 +3848,7 @@ MonoBehaviour:
   afterSprite2: {fileID: 21300000, guid: 745d16b738ede594ab5818a459144493, type: 3}
   interval: 0.1
   isWarped: 0
-  respawn_X_Before: 600
+  respawn_X_Before: 360
   respawn_Y_Before: -450
   respawn_X_After: -120
   respawn_Y_After: -450
