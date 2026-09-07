@@ -55,7 +55,7 @@
     <UnityVersion>6000.0.81f1</UnityVersion>
   </PropertyGroup>
   <ItemGroup>
-    <Analyzer Include="C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\Common7\IDE\Extensions\Microsoft\Visual Studio Tools for Unity\Analyzers\Microsoft.Unity.Analyzers.dll" />
+    <Analyzer Include="C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\Microsoft\Visual Studio Tools for Unity\Analyzers\Microsoft.Unity.Analyzers.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.0.81f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.SourceGenerators.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.0.81f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.0.81f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
@@ -66,10 +66,12 @@
     <Compile Include="Assets\Script\UI_03\LoopAnimation.cs" />
     <Compile Include="Assets\Script\UI_01\TextAnimation1.cs" />
     <Compile Include="Assets\Script\UI_01\GaugeTextAnimation.cs" />
+    <Compile Include="Assets\Script\UI_14\CreateAnimationManager.cs" />
     <Compile Include="Assets\Script\UI_01\ButtonAnimationOnRollOver2.cs" />
     <Compile Include="Assets\Script\UI_01\OnClickStart.cs" />
     <Compile Include="Assets\Script\UI_01\ButtonAnimationOnRollOver1.cs" />
     <Compile Include="Assets\Script\UI_01\ButtonAnimationOnRollOver3.cs" />
+    <Compile Include="Assets\Script\HighJump.cs" />
     <Compile Include="Assets\Script\UI_02\CreateAnimation.cs" />
     <Compile Include="Assets\Script\UI_01\MoveSceneAnimation.cs" />
     <Compile Include="Assets\Script\UI_02\StartMoveSceneAnimation.cs" />
