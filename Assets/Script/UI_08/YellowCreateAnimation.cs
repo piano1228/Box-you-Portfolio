@@ -140,6 +140,27 @@ public class YellowCreateAnimation : MonoBehaviour
             .Play()
             .AsyncWaitForCompletion();
 
+        if (isLimited)
+        {
+            await UniTask.Delay(TimeSpan.FromSeconds(interval));
+
+            await createImage.rectTransform.DOSizeDelta
+            (new Vector2(create_X_2, create_Y_2), 0.5f)
+            .SetEase(Ease.OutCubic)
+            .SetLink(gameObject)
+            .OnUpdate(() =>
+            {
+                Rect rect = createImage.rectTransform.rect;
+
+                collider.size = rect.size;
+                collider.offset = new Vector2(-rect.width / 2f, 0f);
+            })
+            .Play()
+            .AsyncWaitForCompletion();
+
+            isOpened = false;
+            isOpened1 = false;
+        }
         isOpened = false;
     }
 
