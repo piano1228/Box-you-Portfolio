@@ -18,6 +18,9 @@ EditorBuildSettings:
     path: Assets/Scenes/UI_move.unity
     guid: c385afb17e71be442a346a4f11237b36
   - enabled: 1
+    path: Assets/Scenes/UI_-01.unity
+    guid: 093fb37a7cf96ef4e9ed31754ff6c8bd
+  - enabled: 1
     path: Assets/Scenes/UI_00.unity
     guid: 4d938b5cc43319349bde9503084a2da5
   - enabled: 1
