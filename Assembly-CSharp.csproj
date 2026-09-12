@@ -63,6 +63,7 @@
   <ItemGroup>
     <Compile Include="Assets\Script\UI_03\KillPlayer.cs" />
     <Compile Include="Assets\Script\UI_01\GaugeAnimation.cs" />
+    <Compile Include="Assets\Script\UI_24\Prologue.cs" />
     <Compile Include="Assets\Script\UI_03\LoopAnimation.cs" />
     <Compile Include="Assets\Script\UI_01\TextAnimation1.cs" />
     <Compile Include="Assets\Script\UI_01\GaugeTextAnimation.cs" />
@@ -79,9 +80,13 @@
     <Compile Include="Assets\Script\UI_01\TutorialAnimation.cs" />
     <Compile Include="Assets\Script\UI_02\GoalController.cs" />
     <Compile Include="Assets\Script\YellowTutorialAnimation.cs" />
+    <Compile Include="Assets\Script\UI_24\UICreateAnimation.cs" />
     <Compile Include="Assets\Script\ButtonUIEffect.cs" />
+    <Compile Include="Assets\Script\UI_24\CharaMove.cs" />
     <Compile Include="Assets\Script\UI_05\ChangeColor.cs" />
     <Compile Include="Assets\Script\AudioController.cs" />
+    <Compile Include="Assets\Script\UI_24\TextAnimation.cs" />
+    <Compile Include="Assets\Script\UI_23\CreateUI_23.cs" />
     <Compile Include="Assets\Script\UI_08\YellowCreateAnimation.cs" />
     <Compile Include="Assets\Script\UI_02\Player.cs" />
     <Compile Include="Assets\Script\UI_03\UpDownAnimation.cs" />
@@ -90,6 +95,7 @@
     <Compile Include="Assets\Script\UI_01\ButtonAnimationOnRollOver4.cs" />
     <Compile Include="Assets\Script\UI_01\ClearDialogAnimations.cs" />
     <Compile Include="Assets\Script\UI_08\WarpAnimation.cs" />
+    <Compile Include="Assets\Script\UI_24\GameDisplayCreate.cs" />
     <Compile Include="Assets\Script\UI_05\KillPlayer_STAGE4.cs" />
   </ItemGroup>
   <ItemGroup>

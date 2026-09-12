@@ -7,5 +7,7 @@ Builds/
 Logs/
 UserSettings/
 
+Assets/TextMesh Pro/Fonts/KiwiMaru-Light SDF.asset
+
 # Visual Studio
 .vs/
