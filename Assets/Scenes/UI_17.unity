@@ -674,7 +674,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'NICE!
+  m_text: 'COMPLETE!
 
 '
   m_isRightToLeft: 0
@@ -1107,7 +1107,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   moveSceneAnimation: {fileID: 1961076779}
-  nextSceneName: UI_18
+  nextSceneName: UI_17_Story_18
   backGround: {fileID: 822107410}
 --- !u!61 &406312970
 BoxCollider2D:
@@ -5391,7 +5391,7 @@ GameObject:
   - component: {fileID: 1639537632}
   - component: {fileID: 1639537631}
   m_Layer: 5
-  m_Name: NICE!
+  m_Name: COMPLETE!
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

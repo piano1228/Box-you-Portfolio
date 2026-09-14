@@ -61,9 +61,11 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.0.81f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets\Script\UI_25_Ending\Ending.cs" />
     <Compile Include="Assets\Script\UI_03\KillPlayer.cs" />
     <Compile Include="Assets\Script\UI_01\GaugeAnimation.cs" />
     <Compile Include="Assets\Script\UI_24\Prologue.cs" />
+    <Compile Include="Assets\Script\UI_24\Story.cs" />
     <Compile Include="Assets\Script\UI_03\LoopAnimation.cs" />
     <Compile Include="Assets\Script\UI_01\TextAnimation1.cs" />
     <Compile Include="Assets\Script\UI_01\GaugeTextAnimation.cs" />
@@ -73,6 +75,7 @@
     <Compile Include="Assets\Script\UI_01\ButtonAnimationOnRollOver1.cs" />
     <Compile Include="Assets\Script\UI_18\ImageExpand.cs" />
     <Compile Include="Assets\Script\UI_01\ButtonAnimationOnRollOver3.cs" />
+    <Compile Include="Assets\Script\UI_26_Title\DisPlay.cs" />
     <Compile Include="Assets\Script\HighJump.cs" />
     <Compile Include="Assets\Script\UI_02\CreateAnimation.cs" />
     <Compile Include="Assets\Script\UI_01\MoveSceneAnimation.cs" />
