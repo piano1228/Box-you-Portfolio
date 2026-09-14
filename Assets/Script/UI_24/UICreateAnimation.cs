@@ -9,6 +9,8 @@ public class UICreateAnimation : MonoBehaviour
     [SerializeField] private Image textUI_2;
     [SerializeField] private Image textUI_3;
 
+    [SerializeField] public GameObject ui;
+
     public async UniTask UICreate()
     {
         await UniTask.WhenAll(

@@ -65,6 +65,7 @@ public class ImageExpand : MonoBehaviour
         await firstRect
             .DOSizeDelta(firstSize, duration)
             .SetEase(Ease.InSine)
+            .SetLink(firstRect.gameObject)
             .Play()
             .AsyncWaitForCompletion();
 
@@ -76,6 +77,7 @@ public class ImageExpand : MonoBehaviour
         await secondRect
             .DOSizeDelta(secondSize, coolDuration)
             .SetEase(Ease.InSine)
+            .SetLink(secondRect.gameObject)
             .Play()
             .AsyncWaitForCompletion();
 
