@@ -1589,6 +1589,7 @@ MonoBehaviour:
   - "\u3044\u3053\u3046\u4EBA\u9593\u3055\u3093\uFF01"
   - "\u50D5\u306E\u8272\u3092\u63A2\u3057\u306B\uFF01"
   textSpeed: 0.1
+  seInterval: 2
 --- !u!4 &1075836149
 Transform:
   m_ObjectHideFlags: 0
@@ -2693,6 +2694,7 @@ MonoBehaviour:
   textUI_1: {fileID: 1567912074}
   textUI_2: {fileID: 1951481548}
   textUI_3: {fileID: 747400819}
+  ui: {fileID: 0}
 --- !u!114 &1567912074
 MonoBehaviour:
   m_ObjectHideFlags: 0

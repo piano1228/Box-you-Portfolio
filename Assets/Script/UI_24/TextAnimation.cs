@@ -13,6 +13,9 @@ public class TextAnimation : MonoBehaviour
 
     [SerializeField] private float textSpeed = 0.1f;
 
+    // 何文字ごとにSEを鳴らすか
+    [SerializeField] private int seInterval = 3;
+
     private int currentIndex = 0;
     private Tween textTween;
 
@@ -51,7 +54,6 @@ public class TextAnimation : MonoBehaviour
         {
             isConversation = false;
 
-            // ShowConversation()のawaitを終了させる
             conversationCompletion.TrySetResult();
 
             return;
@@ -82,13 +84,52 @@ public class TextAnimation : MonoBehaviour
 
         string text = conversations[currentIndex];
 
+        int previousCharCount = 0;
+
         textTween = tmp.DOText(
             text,
             text.Length * textSpeed
         )
         .SetEase(Ease.Linear)
         .SetLink(gameObject)
+        .OnUpdate(() =>
+        {
+            int currentCharCount = tmp.text.Length;
+
+            // 文字が増えたとき
+            if (currentCharCount > previousCharCount)
+            {
+                // 指定文字数ごとにSE
+                if (currentCharCount % seInterval == 0)
+                {
+                    char currentChar = tmp.text[currentCharCount - 1];
+
+                    // 句読点や空白ではSEを鳴らさない
+                    if (!IsPunctuation(currentChar))
+                    {
+                        AudioController.Instance.MoziokuriSE();
+                    }
+                }
+            }
+
+            previousCharCount = currentCharCount;
+        })
         .Play();
     }
-}
 
+    // SEを鳴らしたくない文字
+    private bool IsPunctuation(char c)
+    {
+        return c == ' ' ||
+               c == '　' ||
+               c == '、' ||
+               c == '。' ||
+               c == '！' ||
+               c == '？' ||
+               c == '!' ||
+               c == '?' ||
+               c == '、' ||
+               c == '.' ||
+               c == '…';
+    }
+}

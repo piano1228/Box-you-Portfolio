@@ -24,6 +24,7 @@ public class CreateAnimation : MonoBehaviour
     {
         if (isOpend == false)
         {
+            AudioController.Instance.CreateSE();
             Create().Forget();
         }
     }

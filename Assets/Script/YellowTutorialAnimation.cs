@@ -43,6 +43,7 @@ public class YellowTutorialAnimation : MonoBehaviour
     {
         if (!isOpened && !isOpened1)
         {
+            AudioController.Instance.TutorialSE();
             OpenYellowTutorial().Forget();
         }
     }
@@ -51,6 +52,7 @@ public class YellowTutorialAnimation : MonoBehaviour
     {
         if (!isOpened && isOpened1)
         {
+            AudioController.Instance.TutorialSE();
             CloseYellowTutorial().Forget();
         }
     }

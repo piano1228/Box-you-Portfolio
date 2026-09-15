@@ -24,6 +24,7 @@ public class YellowCreateAnimation : MonoBehaviour
     {
         if (!isOpened && !isOpened1)
         {
+            AudioController.Instance.CreateSE();
             OpenOriginLeft().Forget();
         }
     }
@@ -32,6 +33,7 @@ public class YellowCreateAnimation : MonoBehaviour
     {
         if (!isOpened && isOpened1)
         {
+            AudioController.Instance.CreateSE();
             CloseOriginRight().Forget();
         }
     }
@@ -41,6 +43,7 @@ public class YellowCreateAnimation : MonoBehaviour
     {
         if (!isOpened && !isOpened1)
         {
+            AudioController.Instance.CreateSE();
             OpenOriginRight().Forget();
         }
     }
@@ -49,6 +52,7 @@ public class YellowCreateAnimation : MonoBehaviour
     {
         if (!isOpened && isOpened1)
         {
+            AudioController.Instance.CreateSE();
             CloseOriginLeft().Forget();
         }
     }

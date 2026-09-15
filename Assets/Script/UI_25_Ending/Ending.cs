@@ -24,12 +24,14 @@ public class Ending : MonoBehaviour
 
         await charaMove.MoveToPosition(480, -480, 7);
 
+        AudioController.Instance.TutorialSE();
         uICreateAnimation.ui.SetActive(true);
 
         await textAnimation.ShowConversation();
 
         backGround.SetActive(false);
 
+        AudioController.Instance.TutorialSE();
         await moveSceneAnimation.NextScene(nextScename);
 
     }

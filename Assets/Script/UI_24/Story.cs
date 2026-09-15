@@ -23,6 +23,7 @@ public class Story : MonoBehaviour
 
         await UniTask.Delay(1500);
 
+        AudioController.Instance.TutorialSE();
         await uICreateAnimation.UICreate();
 
         await UniTask.Delay(500);
@@ -31,6 +32,7 @@ public class Story : MonoBehaviour
 
         backGround.SetActive(false);
 
+        AudioController.Instance.TutorialSE();
         await moveSceneAnimation.NextScene(nextScename);
     }
 

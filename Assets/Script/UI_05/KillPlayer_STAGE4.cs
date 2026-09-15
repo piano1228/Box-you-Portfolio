@@ -12,6 +12,7 @@ public class KillPlayer_STAGE4 : MonoBehaviour
         {
             RectTransform rectTransform = collision.gameObject.GetComponent<RectTransform>();
             //Debug.Log("G‚ê‚Ä‚éƒjƒƒƒ“");
+            AudioController.Instance.DamageSE();
             rectTransform.anchoredPosition = new Vector2(respawn_X, respawn_Y);
         }
     }

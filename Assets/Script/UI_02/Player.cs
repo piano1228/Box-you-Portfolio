@@ -56,6 +56,7 @@ public class Player : MonoBehaviour
 
         if ((Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.W)) && isGrounded == true)
         {
+            AudioController.Instance.JampSE();
             _rb.linearVelocityY = jumpForce;
         }
     }
