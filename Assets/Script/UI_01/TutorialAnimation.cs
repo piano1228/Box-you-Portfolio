@@ -31,6 +31,7 @@ public class TutorialAnimation : MonoBehaviour
     {
         if (!isOpened && !isOpened1)
         {
+            AudioController.Instance.TutorialSE();
             OpenTutorial().Forget();
         }
     }
@@ -39,6 +40,7 @@ public class TutorialAnimation : MonoBehaviour
     {
         if (!isOpened && isOpened1)
         {
+            AudioController.Instance.TutorialSE();
             CloseTutorial().Forget();
         }
     }

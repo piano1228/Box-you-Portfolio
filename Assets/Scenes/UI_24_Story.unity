@@ -2589,6 +2589,7 @@ MonoBehaviour:
   textUI_1: {fileID: 1639121494}
   textUI_2: {fileID: 610742067}
   textUI_3: {fileID: 1368036870}
+  ui: {fileID: 0}
 --- !u!1 &1648971293
 GameObject:
   m_ObjectHideFlags: 0
@@ -3672,6 +3673,7 @@ MonoBehaviour:
   - "\u3055\u3044\u3054\u306B...."
   - "\u672C\u5F53\u306B\u3042\u308A\u304C\u3068\u3046\uFF01\uFF01"
   textSpeed: 0.1
+  seInterval: 2
 --- !u!4 &2131102227
 Transform:
   m_ObjectHideFlags: 0

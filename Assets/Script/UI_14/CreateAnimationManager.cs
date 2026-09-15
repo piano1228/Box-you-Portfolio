@@ -17,6 +17,7 @@ public class CreateAnimationManager : MonoBehaviour
     private async UniTask CreateAll()
     {
         isClicked = true;
+        AudioController.Instance.CreateSE();
         await UniTask.WhenAll(
             createAnimations[0].Create(),
             createAnimations[1].Create(),

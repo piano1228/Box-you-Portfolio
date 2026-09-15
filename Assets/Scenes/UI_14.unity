@@ -1469,7 +1469,7 @@ GameObject:
   - component: {fileID: 334594575}
   - component: {fileID: 334594574}
   - component: {fileID: 334594573}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Scaffold_CreateAnimation3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1505,7 +1505,7 @@ BoxCollider2D:
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: 1f09dc12b2963cb4f92f39bcd5587c27, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -6807,7 +6807,7 @@ GameObject:
   - component: {fileID: 1423669116}
   - component: {fileID: 1423669115}
   - component: {fileID: 1423669114}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Scaffold_CreateAnimation1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6843,7 +6843,7 @@ BoxCollider2D:
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: 1f09dc12b2963cb4f92f39bcd5587c27, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -7627,7 +7627,7 @@ GameObject:
   - component: {fileID: 1575850647}
   - component: {fileID: 1575850646}
   - component: {fileID: 1575850645}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Scaffold_CreateAnimation4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7663,7 +7663,7 @@ BoxCollider2D:
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: 1f09dc12b2963cb4f92f39bcd5587c27, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -7980,7 +7980,7 @@ GameObject:
   - component: {fileID: 1635279032}
   - component: {fileID: 1635279031}
   - component: {fileID: 1635279030}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Scaffold_CreateAnimation5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8016,7 +8016,7 @@ BoxCollider2D:
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: 1f09dc12b2963cb4f92f39bcd5587c27, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -9970,7 +9970,7 @@ GameObject:
   - component: {fileID: 1980024016}
   - component: {fileID: 1980024015}
   - component: {fileID: 1980024014}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Scaffold_CreateAnimation2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10006,7 +10006,7 @@ BoxCollider2D:
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: 1f09dc12b2963cb4f92f39bcd5587c27, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0

@@ -30,6 +30,7 @@ public class WarpAnimation : MonoBehaviour
 
     public void OnClickWarp()
     {
+        AudioController.Instance.WarpSE();
         Warp().Forget();
     }
 

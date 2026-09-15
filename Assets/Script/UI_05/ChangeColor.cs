@@ -16,6 +16,7 @@ public class ChangeColor: MonoBehaviour
 
     public void OnClickChangeColor()
     {
+        AudioController.Instance.ChangeSE();
         isRed = !isRed;
 
         targetImage.sprite = isRed ? redSprite : blueSprite;

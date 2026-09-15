@@ -12,6 +12,7 @@ public class GoalController : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Player"))
         {
+            AudioController.Instance.GoalSE();
             backGround.SetActive(false);
             Destroy(gameObject);
             moveSceneAnimation.NextScene(nextSceneName).Forget();

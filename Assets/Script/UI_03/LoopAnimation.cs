@@ -28,13 +28,20 @@ public class LoopAnimation : MonoBehaviour
 
     public void OnClickPlay()
     {
-        Debug.Log("ŒÄ‚Î‚ê‚½‚æ");
-        tweener?.Play();
+        if (tweener != null && tweener.IsActive() && !tweener.IsPlaying())
+        {
+            tweener.Play();
+            AudioController.Instance.PlaySE();
+        }
     }
 
     public void OnClickPause()
     {
-        tweener?.Pause();
+        if (tweener != null && tweener.IsActive() && tweener.IsPlaying())
+        {
+            tweener.Pause();
+            AudioController.Instance.PauseSE();
+        }
     }
 
     public void  PlayAnimation()

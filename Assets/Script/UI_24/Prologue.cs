@@ -20,12 +20,14 @@ public class Prologue : MonoBehaviour
 
     public async UniTask Flow()
     {
+        AudioController.Instance.TutorialSE();
         await gameDisplayCreate.DisplayCreate();
 
         await charaMove.MoveToPosition(900, -490, 7);
 
         await UniTask.Delay(2000);
 
+        AudioController.Instance.TutorialSE();
         await uICreateAnimation.UICreate();
 
         //textAnimation.textUI.SetActive(true);
@@ -36,6 +38,7 @@ public class Prologue : MonoBehaviour
 
         backGround.SetActive(false);
 
+        AudioController.Instance.TutorialSE();
         await moveSceneAnimation.NextScene(nextScename);
 
         

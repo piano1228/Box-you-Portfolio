@@ -37,6 +37,7 @@ public class UpDownAnimation : MonoBehaviour
     {
         if (isOpendUp == false)
         {
+            AudioController.Instance.UpSE();
             Up().Forget();
         }
     }
@@ -45,6 +46,7 @@ public class UpDownAnimation : MonoBehaviour
     {
         if (isOpendDown == false)
         {
+            AudioController.Instance.DownSE();
             Down().Forget();
         }
     }

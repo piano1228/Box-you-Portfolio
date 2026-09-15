@@ -10,6 +10,7 @@ public class OnClickStart : MonoBehaviour
 
     public void OnClickNextScene()
     {
+        AudioController.Instance.StartSE();
         backGround.SetActive(false);
         backGround1.SetActive(false);
         moveSceneAnimation.NextScene(nextSceneName).Forget();

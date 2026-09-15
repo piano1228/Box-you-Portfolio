@@ -45,6 +45,7 @@ public class ImageExpand : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.E) && !isAnimating)
         {
+            AudioController.Instance.MutekiSE();
             ExpandImages().Forget();
         }
     }

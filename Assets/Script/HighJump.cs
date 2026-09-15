@@ -18,6 +18,7 @@ public class HighJump : MonoBehaviour
     {
         if (!isClicked)
         {
+            AudioController.Instance.HighJumpSE();
             GiveHighJump().Forget();
         }
     }

@@ -37,6 +37,7 @@ public class CreateUI_23 : MonoBehaviour
     {
         if (!isOpened && !isOpened1)
         {
+            AudioController.Instance.CreateSE();
             Create().Forget();
         }
     }
@@ -45,6 +46,7 @@ public class CreateUI_23 : MonoBehaviour
     {
         if (!isOpened && isOpened1)
         {
+            AudioController.Instance.CreateSE();
             Close().Forget();
         }
     }
