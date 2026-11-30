@@ -20,7 +20,6 @@ public class Prologue : MonoBehaviour
 
     public async UniTask Flow()
     {
-        AudioController.Instance.TutorialSE();
         await gameDisplayCreate.DisplayCreate();
 
         await charaMove.MoveToPosition(900, -490, 7);
