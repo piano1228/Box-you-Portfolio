@@ -73,6 +73,8 @@
     <Compile Include="Assets\Script\UI_01\ButtonAnimationOnRollOver2.cs" />
     <Compile Include="Assets\Script\UI_01\OnClickStart.cs" />
     <Compile Include="Assets\Script\UI_01\ButtonAnimationOnRollOver1.cs" />
+    <Compile Include="Assets\Script\TimeAttack\TimeAttackResult.cs" />
+    <Compile Include="Assets\Script\ScreenShot\ScreenShotCapturer.cs" />
     <Compile Include="Assets\Script\UI_18\ImageExpand.cs" />
     <Compile Include="Assets\Script\UI_01\ButtonAnimationOnRollOver3.cs" />
     <Compile Include="Assets\Script\UI_26_Title\DisPlay.cs" />
@@ -88,6 +90,7 @@
     <Compile Include="Assets\Script\UI_24\CharaMove.cs" />
     <Compile Include="Assets\Script\UI_05\ChangeColor.cs" />
     <Compile Include="Assets\Script\AudioController.cs" />
+    <Compile Include="Assets\Script\TimeAttack\TimeAttackManager.cs" />
     <Compile Include="Assets\Script\UI_24\TextAnimation.cs" />
     <Compile Include="Assets\Script\UI_23\CreateUI_23.cs" />
     <Compile Include="Assets\Script\UI_08\YellowCreateAnimation.cs" />
