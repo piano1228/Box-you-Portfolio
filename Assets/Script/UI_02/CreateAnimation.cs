@@ -51,7 +51,7 @@ public class CreateAnimation : MonoBehaviour
             await UniTask.Delay(TimeSpan.FromSeconds(interval));
 
             await scaffold.rectTransform.DOSizeDelta
-                (new Vector2(0, 0), 0.5f)
+                (new Vector2(0, 4), 0.5f)
                 .SetEase(Ease.OutCubic)
                 .SetLink(gameObject)
                 .OnUpdate(() =>

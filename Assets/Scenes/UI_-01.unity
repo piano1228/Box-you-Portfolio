@@ -1029,7 +1029,7 @@ GameObject:
   - component: {fileID: 639410534}
   - component: {fileID: 639410533}
   m_Layer: 5
-  m_Name: Let's Go!
+  m_Name: Text (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3623,7 +3623,7 @@ GameObject:
   - component: {fileID: 1975643024}
   - component: {fileID: 1975643023}
   m_Layer: 5
-  m_Name: START
+  m_Name: Text (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3941,10 +3941,10 @@ RectTransform:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
-  - {fileID: 1222029423}
   - {fileID: 1847209598}
-  - {fileID: 233412880}
   - {fileID: 983800112}
+  - {fileID: 1222029423}
+  - {fileID: 233412880}
   - {fileID: 1917065084}
   - {fileID: 893865702}
   - {fileID: 609240612}
