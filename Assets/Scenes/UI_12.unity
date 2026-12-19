@@ -2333,54 +2333,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 581609830}
   m_CullTransparentMesh: 1
---- !u!1 &601208434
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 601208436}
-  - component: {fileID: 601208435}
-  m_Layer: 0
-  m_Name: OnClickStart
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!114 &601208435
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 601208434}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b7e568148e070b84781773502b66f9cd, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  moveSceneAnimation: {fileID: 1757955501}
-  nextSceneName: UI_02
-  backGround: {fileID: 0}
-  backGround1: {fileID: 0}
---- !u!4 &601208436
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 601208434}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &652699176
 GameObject:
   m_ObjectHideFlags: 0
@@ -7522,7 +7474,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 601208435}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: OnClickStart, Assembly-CSharp
         m_MethodName: OnClickNextScene
         m_Mode: 1
@@ -9251,6 +9203,5 @@ SceneRoots:
   - {fileID: 2032220754}
   - {fileID: 63122373}
   - {fileID: 832498361}
-  - {fileID: 601208436}
   - {fileID: 1121393126}
   - {fileID: 1757955502}
