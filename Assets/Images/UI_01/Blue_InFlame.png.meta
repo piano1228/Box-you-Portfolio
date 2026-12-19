@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 73a2e45091a927e40ae102add741357e
+guid: 506a2786ddd20884e97f52bf261a85ff
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4638107031064366128
-    second: "\u304A\u8A66\u3057_0"
+      213: 3100875739104772998
+    second: Blue_InFlame_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -48,10 +48,10 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 1
   spriteExtrude: 1
-  spriteMeshType: 0
+  spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 1
+  spritePixelsToUnits: 50
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -126,13 +126,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "\u304A\u8A66\u3057_0"
+      name: Blue_InFlame_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 11
-        height: 32
+        width: 50
+        height: 50
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0d3ba2f9a3222afb0800000000000000
-      internalID: -4638107031064366128
+      spriteID: 68387f93e06880b20800000000000000
+      internalID: 3100875739104772998
       vertices: []
       indices: 
       edges: []
@@ -161,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "\u304A\u8A66\u3057_0": -4638107031064366128
+      Blue_InFlame_0: 3100875739104772998
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
