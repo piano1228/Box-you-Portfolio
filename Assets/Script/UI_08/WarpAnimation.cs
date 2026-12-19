@@ -1,9 +1,6 @@
 using Cysharp.Threading.Tasks;
-using DG.Tweening;
-using System.Security.Cryptography;
 using UnityEngine;
 using UnityEngine.UI;
-using UnityEngine.SceneManagement;
 using System;
 
 
@@ -36,7 +33,6 @@ public class WarpAnimation : MonoBehaviour
 
     public async UniTask Warp()
     {
-
         warpImage1.sprite = afterSprite1;
         warpImage2.sprite = afterSprite2;
 
@@ -48,9 +44,9 @@ public class WarpAnimation : MonoBehaviour
         warpImage2.sprite = beforeSprite2;
     }
 
+
     public void OnTriggerEnter2D(Collider2D collision)
     {
-
         if (collision.gameObject.CompareTag("Player"))
         {
             if (isWarped)
@@ -66,6 +62,5 @@ public class WarpAnimation : MonoBehaviour
         }
 
     }
-
 }
 
