@@ -10,8 +10,8 @@ public class ImageExpand : MonoBehaviour
     [SerializeField] private Image secondImage;
     [SerializeField] private Image lightBlueImage;
 
-    [SerializeField] private float duration = 1.0f;
-    [SerializeField] private float coolDuration = 1.0f;
+    [SerializeField] private float duration = 2.0f;
+    [SerializeField] private float coolDuration = 0.5f;
 
     [SerializeField] private GameObject player;
     [SerializeField] private string originLayer = "Player";
@@ -43,7 +43,7 @@ public class ImageExpand : MonoBehaviour
 
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.E) && !isAnimating)
+        if (Input.GetKeyDown(KeyCode.Space) && !isAnimating)
         {
             AudioController.Instance.MutekiSE();
             ExpandImages().Forget();
