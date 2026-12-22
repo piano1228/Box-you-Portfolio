@@ -16,6 +16,14 @@ public class Player : MonoBehaviour
 
     private bool isGrounded;
     public bool IsGrounded => isGrounded;
+
+    //エフェクト再生用
+    [SerializeField] private RectTransform playerRect;
+    [SerializeField] private RectTransform jumpParticleRect;
+    [SerializeField] private Vector2 particleOffset = new Vector2(0, -40);
+    [SerializeField] private ParticleSystem jumpParticle;
+
+
     private void Start()
     {
         _rb = GetComponent<Rigidbody2D>();
@@ -57,6 +65,13 @@ public class Player : MonoBehaviour
         if ((/*Input.GetKeyDown(KeyCode.Space) || */Input.GetKeyDown(KeyCode.W)) && isGrounded == true)
         {
             AudioController.Instance.JampSE();
+
+            // ジャンプパーティクルの位置を設定
+            jumpParticleRect.position = playerRect.TransformPoint(particleOffset);
+
+            // パーティクルを再生
+            jumpParticle.Play();
+
             _rb.linearVelocityY = jumpForce;
         }
     }
