@@ -3900,7 +3900,7 @@ MonoBehaviour:
     m_Bits: 64
   playerRect: {fileID: 897077460}
   jumpParticleRect: {fileID: 2005785416}
-  particleOffset: {x: 0, y: -35}
+  particleOffset: {x: 0, y: -42}
   jumpParticle: {fileID: 2005785415}
 --- !u!222 &897077465
 CanvasRenderer:

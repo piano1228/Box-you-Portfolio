@@ -20,7 +20,7 @@ public class Player : MonoBehaviour
     //エフェクト再生用
     [SerializeField] private RectTransform playerRect;
     [SerializeField] private RectTransform jumpParticleRect;
-    [SerializeField] private Vector2 particleOffset = new Vector2(0, -40);
+    [SerializeField] private Vector2 particleOffset = new Vector2(0, -42);
     [SerializeField] private ParticleSystem jumpParticle;
 
 

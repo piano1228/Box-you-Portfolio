@@ -3752,7 +3752,7 @@ MonoBehaviour:
     m_Bits: 64
   playerRect: {fileID: 1006638081}
   jumpParticleRect: {fileID: 1697325802}
-  particleOffset: {x: 0, y: -35}
+  particleOffset: {x: 0, y: -42}
   jumpParticle: {fileID: 1697325801}
 --- !u!224 &1006638081
 RectTransform:

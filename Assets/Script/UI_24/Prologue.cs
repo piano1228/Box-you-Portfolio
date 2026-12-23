@@ -22,7 +22,7 @@ public class Prologue : MonoBehaviour
     {
         await gameDisplayCreate.DisplayCreate();
 
-        await charaMove.MoveToPosition(900, -480, 7);
+        await charaMove.MoveToPosition(900, -486, 7);
 
         await UniTask.Delay(2000);
 
