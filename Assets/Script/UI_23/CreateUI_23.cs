@@ -1,6 +1,8 @@
+
 using Cysharp.Threading.Tasks;
 using DG.Tweening;
 using System;
+using System.Threading;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -32,7 +34,6 @@ public class CreateUI_23 : MonoBehaviour
     private bool isOpened = false;
     private bool isOpened1 = false;
 
-
     public void OnClickCreate()
     {
         if (!isOpened && !isOpened1)
@@ -56,108 +57,135 @@ public class CreateUI_23 : MonoBehaviour
         isOpened = true;
         isOpened1 = true;
 
-        await createUI_1.rectTransform.DOSizeDelta
-            (new Vector2(createUI_1_X_1, createUI_1_Y_1), createSpeed_1)
-            .SetEase(Ease.OutCubic)
-            .SetLink(gameObject)
-            .OnUpdate(() =>
-            {
-                createUI_collider_1.size = createUI_1.rectTransform.sizeDelta;
-            })
-            .Play()
-            .AsyncWaitForCompletion();
+        var token = this.GetCancellationTokenOnDestroy();
 
-        await UniTask.Delay(TimeSpan.FromSeconds(interval));
+        try
+        {
+            await createUI_1.rectTransform.DOSizeDelta
+                (new Vector2(createUI_1_X_1, createUI_1_Y_1), createSpeed_1)
+                .SetEase(Ease.OutCubic)
+                .SetLink(gameObject)
+                .OnUpdate(() =>
+                {
+                    createUI_collider_1.size = createUI_1.rectTransform.sizeDelta;
+                })
+                .Play()
+                .AsyncWaitForCompletion();
 
-        await createUI_1.rectTransform.DOSizeDelta
-            (new Vector2(createUI_1_X_2, createUI_1_Y_2), createSpeed_1)
-            .SetEase(Ease.OutCubic)
-            .SetLink(gameObject)
-            .OnUpdate(() =>
-            {
-                createUI_collider_1.size = createUI_1.rectTransform.sizeDelta;
-            })
-            .Play()
-            .AsyncWaitForCompletion();
+            await UniTask.Delay(
+                TimeSpan.FromSeconds(interval),
+                cancellationToken: token
+            );
 
-        await UniTask.Delay(TimeSpan.FromSeconds(delay));
+            await createUI_1.rectTransform.DOSizeDelta
+                (new Vector2(createUI_1_X_2, createUI_1_Y_2), createSpeed_1)
+                .SetEase(Ease.OutCubic)
+                .SetLink(gameObject)
+                .OnUpdate(() =>
+                {
+                    createUI_collider_1.size = createUI_1.rectTransform.sizeDelta;
+                })
+                .Play()
+                .AsyncWaitForCompletion();
 
-        await createUI_2.rectTransform.DOSizeDelta
-            (new Vector2(createUI_2_X_1, createUI_2_Y_1), createSpeed_2)
-            .SetEase(Ease.OutCubic)
-            .SetLink(gameObject)
-            .OnUpdate(() =>
-            {
-                createUI_collider_2.size = createUI_2.rectTransform.sizeDelta;
-            })
-            .Play()
-            .AsyncWaitForCompletion();
+            await UniTask.Delay(
+                TimeSpan.FromSeconds(delay),
+                cancellationToken: token
+            );
 
-        await UniTask.Delay(TimeSpan.FromSeconds(interval));
+            await createUI_2.rectTransform.DOSizeDelta
+                (new Vector2(createUI_2_X_1, createUI_2_Y_1), createSpeed_2)
+                .SetEase(Ease.OutCubic)
+                .SetLink(gameObject)
+                .OnUpdate(() =>
+                {
+                    createUI_collider_2.size = createUI_2.rectTransform.sizeDelta;
+                })
+                .Play()
+                .AsyncWaitForCompletion();
 
-        await createUI_2.rectTransform.DOSizeDelta
-            (new Vector2(createUI_2_X_2, createUI_2_Y_2), createSpeed_2)
-            .SetEase(Ease.OutCubic)
-            .SetLink(gameObject)
-            .OnUpdate(() =>
-            {
-                createUI_collider_2.size = createUI_2.rectTransform.sizeDelta;
-            })
-            .Play()
-            .AsyncWaitForCompletion();
+            await UniTask.Delay(
+                TimeSpan.FromSeconds(interval),
+                cancellationToken: token
+            );
 
-        isOpened = false;
+            await createUI_2.rectTransform.DOSizeDelta
+                (new Vector2(createUI_2_X_2, createUI_2_Y_2), createSpeed_2)
+                .SetEase(Ease.OutCubic)
+                .SetLink(gameObject)
+                .OnUpdate(() =>
+                {
+                    createUI_collider_2.size = createUI_2.rectTransform.sizeDelta;
+                })
+                .Play()
+                .AsyncWaitForCompletion();
+
+            isOpened = false;
+        }
+        catch (OperationCanceledException)
+        {
+            // GameObject”jŠü‚Íˆ—‚ğI—¹
+        }
     }
 
     public async UniTask Close()
     {
         isOpened = true;
 
-        await createUI_1.rectTransform.DOSizeDelta
-            (new Vector2(createUI_1_X_1, createUI_1_Y_1), createSpeed_1)
-            .SetEase(Ease.OutCubic)
-            .SetLink(gameObject)
-            .OnUpdate(() =>
-            {
-                createUI_collider_1.size = createUI_1.rectTransform.sizeDelta;
-            })
-            .Play()
-            .AsyncWaitForCompletion();
+        var token = this.GetCancellationTokenOnDestroy();
 
-        await createUI_1.rectTransform.DOSizeDelta
-            (new Vector2(createUI_1_X_0, createUI_1_Y_0), createSpeed_1)
-            .SetEase(Ease.OutCubic)
-            .SetLink(gameObject)
-            .OnUpdate(() =>
-            {
-                createUI_collider_1.size = createUI_1.rectTransform.sizeDelta;
-            })
-            .Play()
-            .AsyncWaitForCompletion();
+        try
+        {
+            await createUI_1.rectTransform.DOSizeDelta
+                (new Vector2(createUI_1_X_1, createUI_1_Y_1), createSpeed_1)
+                .SetEase(Ease.OutCubic)
+                .SetLink(gameObject)
+                .OnUpdate(() =>
+                {
+                    createUI_collider_1.size = createUI_1.rectTransform.sizeDelta;
+                })
+                .Play()
+                .AsyncWaitForCompletion();
 
-        await createUI_2.rectTransform.DOSizeDelta
-            (new Vector2(createUI_2_X_1 , createUI_2_Y_1), createSpeed_2)
-            .SetEase(Ease.OutCubic)
-            .SetLink(gameObject)
-            .OnUpdate(() =>
-            {
-                createUI_collider_2.size = createUI_2.rectTransform.sizeDelta;
-            })
-            .Play()
-            .AsyncWaitForCompletion();
+            await createUI_1.rectTransform.DOSizeDelta
+                (new Vector2(createUI_1_X_0, createUI_1_Y_0), createSpeed_1)
+                .SetEase(Ease.OutCubic)
+                .SetLink(gameObject)
+                .OnUpdate(() =>
+                {
+                    createUI_collider_1.size = createUI_1.rectTransform.sizeDelta;
+                })
+                .Play()
+                .AsyncWaitForCompletion();
 
-        await createUI_2.rectTransform.DOSizeDelta
-            (new Vector2(createUI_2_X_0, createUI_2_Y_0), createSpeed_2)
-            .SetEase(Ease.OutCubic)
-            .SetLink(gameObject)
-            .OnUpdate(() =>
-            {
-                createUI_collider_2.size = createUI_2.rectTransform.sizeDelta;
-            })
-            .Play()
-            .AsyncWaitForCompletion();
+            await createUI_2.rectTransform.DOSizeDelta
+                (new Vector2(createUI_2_X_1, createUI_2_Y_1), createSpeed_2)
+                .SetEase(Ease.OutCubic)
+                .SetLink(gameObject)
+                .OnUpdate(() =>
+                {
+                    createUI_collider_2.size = createUI_2.rectTransform.sizeDelta;
+                })
+                .Play()
+                .AsyncWaitForCompletion();
 
-        isOpened = false;
-        isOpened1 = false;
+            await createUI_2.rectTransform.DOSizeDelta
+                (new Vector2(createUI_2_X_0, createUI_2_Y_0), createSpeed_2)
+                .SetEase(Ease.OutCubic)
+                .SetLink(gameObject)
+                .OnUpdate(() =>
+                {
+                    createUI_collider_2.size = createUI_2.rectTransform.sizeDelta;
+                })
+                .Play()
+                .AsyncWaitForCompletion();
+
+            isOpened = false;
+            isOpened1 = false;
+        }
+        catch (OperationCanceledException)
+        {
+            // GameObject”jŠü‚Íˆ—‚ğI—¹
+        }
     }
 }

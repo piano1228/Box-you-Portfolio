@@ -1,15 +1,11 @@
-using Cysharp.Threading.Tasks;
 using DG.Tweening;
-using System.Security.Cryptography;
 using UnityEngine;
 using UnityEngine.UI;
-using UnityEngine.SceneManagement;
-using System;
 
 public class LoopAnimation : MonoBehaviour
 {
     [SerializeField] private Image scaffold;
-    [SerializeField] private BoxCollider2D collider;
+    [SerializeField] private BoxCollider2D boxCollider;
 
     private Tweener tweener;
 
@@ -51,7 +47,7 @@ public class LoopAnimation : MonoBehaviour
                 .SetLink(gameObject)
                 .OnUpdate(() =>
                 {
-                    collider.size = scaffold.rectTransform.sizeDelta;
+                    boxCollider.size = scaffold.rectTransform.sizeDelta;
                 })
                 .SetLoops(-1, LoopType.Yoyo)
                 //.SetAutoKill(false)

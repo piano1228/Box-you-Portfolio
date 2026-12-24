@@ -217,7 +217,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 10882473}
-  collider: {fileID: 10882471}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -366,7 +366,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 23436766}
-  collider: {fileID: 23436764}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -1193,7 +1193,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 523557958}
-  collider: {fileID: 523557956}
+  boxCollider: {fileID: 523557956}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -1532,7 +1532,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 489632612}
-  collider: {fileID: 489632610}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -1681,7 +1681,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 496336363}
-  collider: {fileID: 496336361}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -2793,7 +2793,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1076526406}
-  collider: {fileID: 1076526409}
+  boxCollider: {fileID: 1076526409}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -3778,7 +3778,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 484954475}
-  collider: {fileID: 484954473}
+  boxCollider: {fileID: 484954473}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -4026,7 +4026,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1042130474}
-  collider: {fileID: 1042130472}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -4630,7 +4630,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1322293881}
-  collider: {fileID: 1322293879}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -4779,7 +4779,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1366339575}
-  collider: {fileID: 1366339573}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -4928,7 +4928,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1419630877}
-  collider: {fileID: 1419630875}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -5289,7 +5289,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1508276815}
-  collider: {fileID: 1508276813}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -5759,7 +5759,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1677088060}
-  collider: {fileID: 1677088058}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -6711,7 +6711,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1882576465}
-  collider: {fileID: 1882576463}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -6792,7 +6792,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1112334121}
-  collider: {fileID: 1112334119}
+  boxCollider: {fileID: 1112334119}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -7092,7 +7092,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1979208855}
-  collider: {fileID: 1979208853}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1

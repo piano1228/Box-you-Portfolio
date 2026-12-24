@@ -10,7 +10,7 @@ using System;
 public class UpDownAnimation : MonoBehaviour
 {
     [SerializeField] private Image scaffold;
-    [SerializeField] private BoxCollider2D collider;
+    [SerializeField] private BoxCollider2D boxCollider;
 
     private bool isOpendUp = false;
     private bool isOpendDown = false;
@@ -70,7 +70,7 @@ public class UpDownAnimation : MonoBehaviour
                     .SetLink(gameObject)
                     .OnUpdate(() =>
                     {
-                        collider.size = scaffold.rectTransform.sizeDelta;
+                        boxCollider.size = scaffold.rectTransform.sizeDelta;
                     })
                     .Play()
                     .AsyncWaitForCompletion();
@@ -89,7 +89,7 @@ public class UpDownAnimation : MonoBehaviour
                         .SetLink(gameObject)
                         .OnUpdate(() =>
                         {
-                            collider.size = scaffold.rectTransform.sizeDelta;
+                            boxCollider.size = scaffold.rectTransform.sizeDelta;
                         })
                         .Play()
                         .AsyncWaitForCompletion();
@@ -111,7 +111,7 @@ public class UpDownAnimation : MonoBehaviour
                 .SetLink(gameObject)
                 .OnUpdate(() =>
                 {
-                    collider.size = scaffold.rectTransform.sizeDelta;
+                    boxCollider.size = scaffold.rectTransform.sizeDelta;
                 })
                 .Play()
                 .AsyncWaitForCompletion();
@@ -128,7 +128,7 @@ public class UpDownAnimation : MonoBehaviour
                     .SetLink(gameObject)
                     .OnUpdate(() =>
                     {
-                        collider.size = scaffold.rectTransform.sizeDelta;
+                        boxCollider.size = scaffold.rectTransform.sizeDelta;
                     })
                     .Play()
                     .AsyncWaitForCompletion();
@@ -159,7 +159,7 @@ public class UpDownAnimation : MonoBehaviour
                     .SetLink(gameObject)
                     .OnUpdate(() =>
                     {
-                        collider.size = scaffold.rectTransform.sizeDelta;
+                        boxCollider.size = scaffold.rectTransform.sizeDelta;
                     })
                     .Play()
                     .AsyncWaitForCompletion();
@@ -178,7 +178,7 @@ public class UpDownAnimation : MonoBehaviour
                         .SetLink(gameObject)
                         .OnUpdate(() =>
                         {
-                            collider.size = scaffold.rectTransform.sizeDelta;
+                            boxCollider.size = scaffold.rectTransform.sizeDelta;
                         })
                         .Play()
                         .AsyncWaitForCompletion();
@@ -200,7 +200,7 @@ public class UpDownAnimation : MonoBehaviour
                 .SetLink(gameObject)
                 .OnUpdate(() =>
                 {
-                    collider.size = scaffold.rectTransform.sizeDelta;
+                    boxCollider.size = scaffold.rectTransform.sizeDelta;
                 })
                 .Play()
                 .AsyncWaitForCompletion();
@@ -217,7 +217,7 @@ public class UpDownAnimation : MonoBehaviour
                     .SetLink(gameObject)
                     .OnUpdate(() =>
                     {
-                        collider.size = scaffold.rectTransform.sizeDelta;
+                        boxCollider.size = scaffold.rectTransform.sizeDelta;
                     })
                     .Play()
                     .AsyncWaitForCompletion();

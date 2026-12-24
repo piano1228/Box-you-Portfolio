@@ -3,8 +3,6 @@ using UnityEngine;
 using UnityEngine.UI;
 using System;
 
-
-
 public class WarpAnimation : MonoBehaviour
 {
     [SerializeField] private Image warpImage1;
@@ -23,7 +21,7 @@ public class WarpAnimation : MonoBehaviour
     [SerializeField] private float respawn_X_After;
     [SerializeField] private float respawn_Y_After;
 
-    [SerializeField] private BoxCollider2D collider;
+    [SerializeField] private BoxCollider2D boxCollider;
 
     public void OnClickWarp()
     {
@@ -36,9 +34,9 @@ public class WarpAnimation : MonoBehaviour
         warpImage1.sprite = afterSprite1;
         warpImage2.sprite = afterSprite2;
 
-        collider.enabled = true;
+        boxCollider.enabled = true;
         await UniTask.Delay(TimeSpan.FromSeconds(interval));
-        collider.enabled = false;
+        boxCollider.enabled = false;
 
         warpImage1.sprite = beforeSprite1;
         warpImage2.sprite = beforeSprite2;

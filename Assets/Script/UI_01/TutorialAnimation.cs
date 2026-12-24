@@ -1,9 +1,7 @@
 using Cysharp.Threading.Tasks;
 using DG.Tweening;
-using System.Security.Cryptography;
 using UnityEngine;
 using UnityEngine.UI;
-using UnityEngine.SceneManagement;
 using System;
 
 public class TutorialAnimation : MonoBehaviour
@@ -15,17 +13,8 @@ public class TutorialAnimation : MonoBehaviour
     [SerializeField] private float interval;
     [SerializeField] private float delay;
 
-    private bool isOpened=false;
+    private bool isOpened = false;
     private bool isOpened1 = false;
-
-    //[SerializeField] private string nextSceneName;
-    private float originX = 1920;
-    private float originY = 2;
-    /*private void Awake()
-    {
-        originX = moveSceneImage.rectTransform.sizeDelta.x;
-        originY = moveSceneImage.rectTransform.sizeDelta.y;
-    }*/
 
     public void OnClickTutorialOpenAnimation()
     {
@@ -50,108 +39,135 @@ public class TutorialAnimation : MonoBehaviour
         isOpened = true;
         isOpened1 = true;
 
-        await tutrialUI_01.rectTransform.DOSizeDelta
-            (new Vector2(500, originY), 0.5f)
-            .SetEase(Ease.OutCubic)
-            .SetLink(gameObject)
-            .OnUpdate(() =>
-            {
-                collider1.size = tutrialUI_01.rectTransform.sizeDelta;
-            })
-            .Play()
-            .AsyncWaitForCompletion();
+        var token = this.GetCancellationTokenOnDestroy();
 
-        await UniTask.Delay(TimeSpan.FromSeconds(interval));
+        try
+        {
+            await tutrialUI_01.rectTransform.DOSizeDelta
+                (new Vector2(500, 2), 0.5f)
+                .SetEase(Ease.OutCubic)
+                .SetLink(gameObject)
+                .OnUpdate(() =>
+                {
+                    collider1.size = tutrialUI_01.rectTransform.sizeDelta;
+                })
+                .Play()
+                .AsyncWaitForCompletion();
 
-        await tutrialUI_01.rectTransform.DOSizeDelta
-            (new Vector2(500, 400), 0.5f)
-            .SetEase(Ease.OutCubic)
-            .SetLink(gameObject)
-            .OnUpdate(() =>
-            {
-                collider1.size = tutrialUI_01.rectTransform.sizeDelta;
-            })
-            .Play()
-            .AsyncWaitForCompletion();
+            await UniTask.Delay(
+                TimeSpan.FromSeconds(interval),
+                cancellationToken: token
+            );
 
-        await UniTask.Delay(TimeSpan.FromSeconds(delay));
+            await tutrialUI_01.rectTransform.DOSizeDelta
+                (new Vector2(500, 400), 0.5f)
+                .SetEase(Ease.OutCubic)
+                .SetLink(gameObject)
+                .OnUpdate(() =>
+                {
+                    collider1.size = tutrialUI_01.rectTransform.sizeDelta;
+                })
+                .Play()
+                .AsyncWaitForCompletion();
 
-        await tutrialUI_02.rectTransform.DOSizeDelta
-            (new Vector2(350, originY), 0.5f)
-            .SetEase(Ease.OutCubic)
-            .SetLink(gameObject)
-            .OnUpdate(() =>
-            {
-                collider2.size = tutrialUI_02.rectTransform.sizeDelta;
-            })
-            .Play()
-            .AsyncWaitForCompletion();
+            await UniTask.Delay(
+                TimeSpan.FromSeconds(delay),
+                cancellationToken: token
+            );
 
-        await UniTask.Delay(TimeSpan.FromSeconds(interval));
+            await tutrialUI_02.rectTransform.DOSizeDelta
+                (new Vector2(350, 2), 0.5f)
+                .SetEase(Ease.OutCubic)
+                .SetLink(gameObject)
+                .OnUpdate(() =>
+                {
+                    collider2.size = tutrialUI_02.rectTransform.sizeDelta;
+                })
+                .Play()
+                .AsyncWaitForCompletion();
 
-        await tutrialUI_02.rectTransform.DOSizeDelta
-            (new Vector2(350, 400), 0.5f)
-            .SetEase(Ease.OutCubic)
-            .SetLink(gameObject)
-            .OnUpdate(() =>
-            {
-                collider2.size = tutrialUI_02.rectTransform.sizeDelta;
-            })
-            .Play()
-            .AsyncWaitForCompletion();
+            await UniTask.Delay(
+                TimeSpan.FromSeconds(interval),
+                cancellationToken: token
+            );
 
-        isOpened = false;
+            await tutrialUI_02.rectTransform.DOSizeDelta
+                (new Vector2(350, 400), 0.5f)
+                .SetEase(Ease.OutCubic)
+                .SetLink(gameObject)
+                .OnUpdate(() =>
+                {
+                    collider2.size = tutrialUI_02.rectTransform.sizeDelta;
+                })
+                .Play()
+                .AsyncWaitForCompletion();
+
+            isOpened = false;
+        }
+        catch (OperationCanceledException)
+        {
+            // GameObject”jŠü‚Íˆ—‚ğI—¹
+        }
     }
 
     public async UniTask CloseTutorial()
     {
         isOpened = true;
 
-        await tutrialUI_01.rectTransform.DOSizeDelta
-            (new Vector2(500, 2), 0.5f)
-            .SetEase(Ease.OutCubic)
-            .SetLink(gameObject)
-            .OnUpdate(() =>
-            {
-                collider1.size = tutrialUI_01.rectTransform.sizeDelta;
-            })
-            .Play()
-            .AsyncWaitForCompletion();
+        var token = this.GetCancellationTokenOnDestroy();
 
-        await tutrialUI_01.rectTransform.DOSizeDelta
-            (new Vector2(0, 2), 0.5f)
-            .SetEase(Ease.OutCubic)
-            .SetLink(gameObject)
-            .OnUpdate(() =>
-            {
-                collider1.size = tutrialUI_01.rectTransform.sizeDelta;
-            })
-            .Play()
-            .AsyncWaitForCompletion();
+        try
+        {
+            await tutrialUI_01.rectTransform.DOSizeDelta
+                (new Vector2(500, 2), 0.5f)
+                .SetEase(Ease.OutCubic)
+                .SetLink(gameObject)
+                .OnUpdate(() =>
+                {
+                    collider1.size = tutrialUI_01.rectTransform.sizeDelta;
+                })
+                .Play()
+                .AsyncWaitForCompletion();
 
-        await tutrialUI_02.rectTransform.DOSizeDelta
-            (new Vector2(350, 2), 0.5f)
-            .SetEase(Ease.OutCubic)
-            .SetLink(gameObject)
-            .OnUpdate(() =>
-            {
-                collider2.size = tutrialUI_02.rectTransform.sizeDelta;
-            })
-            .Play()
-            .AsyncWaitForCompletion();
+            await tutrialUI_01.rectTransform.DOSizeDelta
+                (new Vector2(0, 2), 0.5f)
+                .SetEase(Ease.OutCubic)
+                .SetLink(gameObject)
+                .OnUpdate(() =>
+                {
+                    collider1.size = tutrialUI_01.rectTransform.sizeDelta;
+                })
+                .Play()
+                .AsyncWaitForCompletion();
 
-        await tutrialUI_02.rectTransform.DOSizeDelta
-            (new Vector2(0, 2), 0.5f)
-            .SetEase(Ease.OutCubic)
-            .SetLink(gameObject)
-            .OnUpdate(() =>
-            {
-                collider2.size = tutrialUI_02.rectTransform.sizeDelta;
-            })
-            .Play()
-            .AsyncWaitForCompletion();
+            await tutrialUI_02.rectTransform.DOSizeDelta
+                (new Vector2(350, 2), 0.5f)
+                .SetEase(Ease.OutCubic)
+                .SetLink(gameObject)
+                .OnUpdate(() =>
+                {
+                    collider2.size = tutrialUI_02.rectTransform.sizeDelta;
+                })
+                .Play()
+                .AsyncWaitForCompletion();
 
-        isOpened = false;
-        isOpened1 = false;
+            await tutrialUI_02.rectTransform.DOSizeDelta
+                (new Vector2(0, 2), 0.5f)
+                .SetEase(Ease.OutCubic)
+                .SetLink(gameObject)
+                .OnUpdate(() =>
+                {
+                    collider2.size = tutrialUI_02.rectTransform.sizeDelta;
+                })
+                .Play()
+                .AsyncWaitForCompletion();
+
+            isOpened = false;
+            isOpened1 = false;
+        }
+        catch (OperationCanceledException)
+        {
+            // GameObject”jŠü‚Íˆ—‚ğI—¹
+        }
     }
 }

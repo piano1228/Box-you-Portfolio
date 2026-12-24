@@ -1,17 +1,18 @@
+
 using Cysharp.Threading.Tasks;
 using DG.Tweening;
 using System;
+using System.Threading;
 using UnityEngine;
 using UnityEngine.UI;
 
 public class YellowCreateAnimation : MonoBehaviour
 {
     [SerializeField] private Image createImage;
-    [SerializeField] private BoxCollider2D collider;
+    [SerializeField] private BoxCollider2D boxCollider;
 
     private bool isOpened = false;
     private bool isOpened1 = false;
-
 
     [SerializeField] private float create_X_1;
     [SerializeField] private float create_Y_1;
@@ -20,6 +21,7 @@ public class YellowCreateAnimation : MonoBehaviour
 
     [SerializeField] private float interval;
     [SerializeField] private bool isLimited;
+
     public void OnClickOpenOriginLeft()
     {
         if (!isOpened && !isOpened1)
@@ -37,7 +39,6 @@ public class YellowCreateAnimation : MonoBehaviour
             CloseOriginRight().Forget();
         }
     }
-
 
     public void OnClickOpenOriginRight()
     {
@@ -57,72 +58,91 @@ public class YellowCreateAnimation : MonoBehaviour
         }
     }
 
-
-
     public async UniTask OpenOriginLeft()
     {
         isOpened = true;
         isOpened1 = true;
 
-        await createImage.rectTransform.DOSizeDelta
-            (new Vector2(create_X_1, create_Y_1), 0.5f)
-            .SetEase(Ease.OutCubic)
-            .SetLink(gameObject)
-            .OnUpdate(() =>
-            {
-                Rect rect = createImage.rectTransform.rect;
+        var token = this.GetCancellationTokenOnDestroy();
 
-                collider.size = rect.size;
-                collider.offset = new Vector2(rect.width / 2f, 0f);
-            })
-            .Play()
-            .AsyncWaitForCompletion();
-
-        if (isLimited)
+        try
         {
-            await UniTask.Delay(TimeSpan.FromSeconds(interval));
-
             await createImage.rectTransform.DOSizeDelta
-            (new Vector2(create_X_2, create_Y_2), 0.5f)
-            .SetEase(Ease.OutCubic)
-            .SetLink(gameObject)
-            .OnUpdate(() =>
-            {
-                Rect rect = createImage.rectTransform.rect;
+                (new Vector2(create_X_1, create_Y_1), 0.5f)
+                .SetEase(Ease.OutCubic)
+                .SetLink(gameObject)
+                .OnUpdate(() =>
+                {
+                    Rect rect = createImage.rectTransform.rect;
 
-                collider.size = rect.size;
-                collider.offset = new Vector2(rect.width / 2f, 0f);
-            })
-            .Play()
-            .AsyncWaitForCompletion();
+                    boxCollider.size = rect.size;
+                    boxCollider.offset = new Vector2(rect.width / 2f, 0f);
+                })
+                .Play()
+                .AsyncWaitForCompletion();
+
+            if (isLimited)
+            {
+                await UniTask.Delay(
+                    TimeSpan.FromSeconds(interval),
+                    cancellationToken: token
+                );
+
+                await createImage.rectTransform.DOSizeDelta
+                    (new Vector2(create_X_2, create_Y_2), 0.5f)
+                    .SetEase(Ease.OutCubic)
+                    .SetLink(gameObject)
+                    .OnUpdate(() =>
+                    {
+                        Rect rect = createImage.rectTransform.rect;
+
+                        boxCollider.size = rect.size;
+                        boxCollider.offset = new Vector2(rect.width / 2f, 0f);
+                    })
+                    .Play()
+                    .AsyncWaitForCompletion();
+
+                isOpened = false;
+                isOpened1 = false;
+            }
 
             isOpened = false;
-            isOpened1 = false;
         }
-
-        isOpened = false;
+        catch (OperationCanceledException)
+        {
+            // GameObject”jŠü‚Íˆ—‚ğI—¹
+        }
     }
 
     public async UniTask CloseOriginRight()
     {
         isOpened = true;
 
-        await createImage.rectTransform.DOSizeDelta
-            (new Vector2(create_X_2, create_Y_2), 0.5f)
-            .SetEase(Ease.OutCubic)
-            .SetLink(gameObject)
-            .OnUpdate(() =>
-            {
-                Rect rect = createImage.rectTransform.rect;
+        var token = this.GetCancellationTokenOnDestroy();
 
-                collider.size = rect.size;
-                collider.offset = new Vector2(rect.width / 2f, 0f);
-            })
-            .Play()
-            .AsyncWaitForCompletion();
+        try
+        {
+            await createImage.rectTransform.DOSizeDelta
+                (new Vector2(create_X_2, create_Y_2), 0.5f)
+                .SetEase(Ease.OutCubic)
+                .SetLink(gameObject)
+                .OnUpdate(() =>
+                {
+                    Rect rect = createImage.rectTransform.rect;
 
-        isOpened = false;
-        isOpened1 = false;
+                    boxCollider.size = rect.size;
+                    boxCollider.offset = new Vector2(rect.width / 2f, 0f);
+                })
+                .Play()
+                .AsyncWaitForCompletion();
+
+            isOpened = false;
+            isOpened1 = false;
+        }
+        catch (OperationCanceledException)
+        {
+            // GameObject”jŠü‚Íˆ—‚ğI—¹
+        }
     }
 
     public async UniTask OpenOriginRight()
@@ -130,68 +150,85 @@ public class YellowCreateAnimation : MonoBehaviour
         isOpened = true;
         isOpened1 = true;
 
-        await createImage.rectTransform.DOSizeDelta
-            (new Vector2(create_X_1, create_Y_1), 0.5f)
-            .SetEase(Ease.OutCubic)
-            .SetLink(gameObject)
-            .OnUpdate(() =>
-            {
-                Rect rect = createImage.rectTransform.rect;
+        var token = this.GetCancellationTokenOnDestroy();
 
-                collider.size = rect.size;
-                collider.offset = new Vector2(-rect.width / 2f, 0f);
-            })
-            .Play()
-            .AsyncWaitForCompletion();
-
-        if (isLimited)
+        try
         {
-            await UniTask.Delay(TimeSpan.FromSeconds(interval));
-
             await createImage.rectTransform.DOSizeDelta
-            (new Vector2(create_X_2, create_Y_2), 0.5f)
-            .SetEase(Ease.OutCubic)
-            .SetLink(gameObject)
-            .OnUpdate(() =>
-            {
-                Rect rect = createImage.rectTransform.rect;
+                (new Vector2(create_X_1, create_Y_1), 0.5f)
+                .SetEase(Ease.OutCubic)
+                .SetLink(gameObject)
+                .OnUpdate(() =>
+                {
+                    Rect rect = createImage.rectTransform.rect;
 
-                collider.size = rect.size;
-                collider.offset = new Vector2(-rect.width / 2f, 0f);
-            })
-            .Play()
-            .AsyncWaitForCompletion();
+                    boxCollider.size = rect.size;
+                    boxCollider.offset = new Vector2(-rect.width / 2f, 0f);
+                })
+                .Play()
+                .AsyncWaitForCompletion();
+
+            if (isLimited)
+            {
+                await UniTask.Delay(
+                    TimeSpan.FromSeconds(interval),
+                    cancellationToken: token
+                );
+
+                await createImage.rectTransform.DOSizeDelta
+                    (new Vector2(create_X_2, create_Y_2), 0.5f)
+                    .SetEase(Ease.OutCubic)
+                    .SetLink(gameObject)
+                    .OnUpdate(() =>
+                    {
+                        Rect rect = createImage.rectTransform.rect;
+
+                        boxCollider.size = rect.size;
+                        boxCollider.offset = new Vector2(-rect.width / 2f, 0f);
+                    })
+                    .Play()
+                    .AsyncWaitForCompletion();
+
+                isOpened = false;
+                isOpened1 = false;
+            }
 
             isOpened = false;
-            isOpened1 = false;
         }
-        isOpened = false;
+        catch (OperationCanceledException)
+        {
+            // GameObject”jŠü‚Íˆ—‚ğI—¹
+        }
     }
 
     public async UniTask CloseOriginLeft()
     {
         isOpened = true;
 
-        await createImage.rectTransform.DOSizeDelta
-            (new Vector2(create_X_2, create_Y_2), 0.5f)
-            .SetEase(Ease.OutCubic)
-            .SetLink(gameObject)
-            .OnUpdate(() =>
-            {
-                Rect rect = createImage.rectTransform.rect;
+        var token = this.GetCancellationTokenOnDestroy();
 
-                collider.size = rect.size;
-                collider.offset = new Vector2(-rect.width / 2f, 0f);
-            })
-            .Play()
-            .AsyncWaitForCompletion();
+        try
+        {
+            await createImage.rectTransform.DOSizeDelta
+                (new Vector2(create_X_2, create_Y_2), 0.5f)
+                .SetEase(Ease.OutCubic)
+                .SetLink(gameObject)
+                .OnUpdate(() =>
+                {
+                    Rect rect = createImage.rectTransform.rect;
 
-        isOpened = false;
-        isOpened1 = false;
+                    boxCollider.size = rect.size;
+                    boxCollider.offset = new Vector2(-rect.width / 2f, 0f);
+                })
+                .Play()
+                .AsyncWaitForCompletion();
+
+            isOpened = false;
+            isOpened1 = false;
+        }
+        catch (OperationCanceledException)
+        {
+            // GameObject”jŠü‚Íˆ—‚ğI—¹
+        }
     }
-
-
-
-
-
 }

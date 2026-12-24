@@ -1,15 +1,13 @@
 using Cysharp.Threading.Tasks;
 using DG.Tweening;
-using System.Security.Cryptography;
 using UnityEngine;
 using UnityEngine.UI;
-using UnityEngine.SceneManagement;
 using System;
 
 public class CreateAnimation : MonoBehaviour
 {
     [SerializeField] private Image scaffold;
-    [SerializeField] private BoxCollider2D collider;
+    [SerializeField] private BoxCollider2D boxCollider;
 
     private bool isOpend=false;
     [SerializeField] private bool reverse;  //縮小の動作まで行うかどうかのbool
@@ -31,39 +29,50 @@ public class CreateAnimation : MonoBehaviour
 
     public async UniTask Create()
     {
-
         isOpend = true;
 
-        await scaffold.rectTransform.DOSizeDelta
-            (new Vector2(x, y), 0.5f)
-            .SetEase(Ease.OutCubic)
-            .SetLink(gameObject)
-            .OnUpdate(() =>
-            {
-                collider.size = scaffold.rectTransform.sizeDelta;
-            })
-            .Play()
-            .AsyncWaitForCompletion();
+        // GameObjectが破棄されたときにキャンセルするトークン
+        var token = this.GetCancellationTokenOnDestroy();
 
-        if (reverse == true)
+        try
         {
-
-            await UniTask.Delay(TimeSpan.FromSeconds(interval));
-
             await scaffold.rectTransform.DOSizeDelta
-                (new Vector2(0, 4), 0.5f)
+                (new Vector2(x, y), 0.5f)
                 .SetEase(Ease.OutCubic)
                 .SetLink(gameObject)
                 .OnUpdate(() =>
                 {
-                    collider.size = scaffold.rectTransform.sizeDelta;
+                    boxCollider.size = scaffold.rectTransform.sizeDelta;
                 })
                 .Play()
                 .AsyncWaitForCompletion();
 
-            isOpend = false;
-        }
+            if (reverse == true)
+            {
+                // GameObjectが破棄されたらキャンセル
+                await UniTask.Delay(
+                    TimeSpan.FromSeconds(interval),
+                    cancellationToken: token
+                );
 
+                await scaffold.rectTransform.DOSizeDelta
+                    (new Vector2(0, 4), 0.5f)
+                    .SetEase(Ease.OutCubic)
+                    .SetLink(gameObject)
+                    .OnUpdate(() =>
+                    {
+                        boxCollider.size = scaffold.rectTransform.sizeDelta;
+                    })
+                    .Play()
+                    .AsyncWaitForCompletion();
+
+                isOpend = false;
+            }
+        }
+        catch (OperationCanceledException)
+        {
+            // GameObject破棄によるキャンセル時は何もしない
+        }
     }
 
 }

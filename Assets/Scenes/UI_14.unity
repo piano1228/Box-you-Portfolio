@@ -674,7 +674,7 @@ MonoBehaviour:
   respawn_Y_Before: -450
   respawn_X_After: -600
   respawn_Y_After: -270
-  collider: {fileID: 180341618}
+  boxCollider: {fileID: 180341618}
 --- !u!1 &194725117
 GameObject:
   m_ObjectHideFlags: 0
@@ -1430,7 +1430,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 275880469}
-  collider: {fileID: 275880467}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -1589,7 +1589,7 @@ MonoBehaviour:
   respawn_Y_Before: 90
   respawn_X_After: -600
   respawn_Y_After: 270
-  collider: {fileID: 282084248}
+  boxCollider: {fileID: 282084248}
 --- !u!1 &308727383
 GameObject:
   m_ObjectHideFlags: 0
@@ -1825,7 +1825,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 334594575}
-  collider: {fileID: 334594573}
+  boxCollider: {fileID: 334594573}
   reverse: 1
   x: 1440
   y: 3
@@ -2103,7 +2103,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 357927013}
-  collider: {fileID: 357927011}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -2714,7 +2714,7 @@ MonoBehaviour:
   respawn_Y_Before: -90
   respawn_X_After: -600
   respawn_Y_After: 90
-  collider: {fileID: 495911175}
+  boxCollider: {fileID: 495911175}
 --- !u!1 &497133179
 GameObject:
   m_ObjectHideFlags: 0
@@ -3728,7 +3728,7 @@ MonoBehaviour:
   respawn_Y_Before: -270
   respawn_X_After: -600
   respawn_Y_After: -90
-  collider: {fileID: 577213959}
+  boxCollider: {fileID: 577213959}
 --- !u!1 &599765822
 GameObject:
   m_ObjectHideFlags: 0
@@ -3827,7 +3827,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 599765826}
-  collider: {fileID: 599765824}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -4334,7 +4334,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 717529651}
-  collider: {fileID: 717529649}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -5822,7 +5822,7 @@ MonoBehaviour:
   respawn_Y_Before: -270
   respawn_X_After: -600
   respawn_Y_After: -90
-  collider: {fileID: 826211313}
+  boxCollider: {fileID: 826211313}
 --- !u!1 &833215344
 GameObject:
   m_ObjectHideFlags: 0
@@ -5931,7 +5931,7 @@ MonoBehaviour:
   respawn_Y_Before: 90
   respawn_X_After: -600
   respawn_Y_After: 270
-  collider: {fileID: 833215346}
+  boxCollider: {fileID: 833215346}
 --- !u!1 &836990331
 GameObject:
   m_ObjectHideFlags: 0
@@ -6105,7 +6105,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 837740710}
-  collider: {fileID: 837740708}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -6759,7 +6759,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1007233680}
-  collider: {fileID: 1007233678}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -6908,7 +6908,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1039588671}
-  collider: {fileID: 1039588669}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -7057,7 +7057,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1047139245}
-  collider: {fileID: 1047139243}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -7291,7 +7291,7 @@ MonoBehaviour:
   respawn_Y_Before: -450
   respawn_X_After: -600
   respawn_Y_After: -270
-  collider: {fileID: 1076837336}
+  boxCollider: {fileID: 1076837336}
 --- !u!1 &1085924944
 GameObject:
   m_ObjectHideFlags: 0
@@ -7391,7 +7391,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1085924948}
-  collider: {fileID: 1085924946}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -7890,7 +7890,7 @@ MonoBehaviour:
   respawn_Y_Before: 270
   respawn_X_After: -600
   respawn_Y_After: 450
-  collider: {fileID: 1180675254}
+  boxCollider: {fileID: 1180675254}
 --- !u!1 &1185745663
 GameObject:
   m_ObjectHideFlags: 0
@@ -8201,7 +8201,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1261298813}
-  collider: {fileID: 1261298811}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -8819,7 +8819,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1423669116}
-  collider: {fileID: 1423669114}
+  boxCollider: {fileID: 1423669114}
   reverse: 1
   x: 1440
   y: 3
@@ -8970,7 +8970,7 @@ MonoBehaviour:
   respawn_Y_Before: -90
   respawn_X_After: -600
   respawn_Y_After: 90
-  collider: {fileID: 1459037154}
+  boxCollider: {fileID: 1459037154}
 --- !u!1 &1485311313
 GameObject:
   m_ObjectHideFlags: 0
@@ -9485,7 +9485,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1575850647}
-  collider: {fileID: 1575850645}
+  boxCollider: {fileID: 1575850645}
   reverse: 1
   x: 1440
   y: 3
@@ -9980,7 +9980,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1635279032}
-  collider: {fileID: 1635279030}
+  boxCollider: {fileID: 1635279030}
   reverse: 1
   x: 1440
   y: 3
@@ -10484,7 +10484,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1703081155}
-  collider: {fileID: 1703081153}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -11315,7 +11315,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1910084599}
-  collider: {fileID: 1910084597}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -11808,7 +11808,7 @@ MonoBehaviour:
   respawn_Y_Before: 270
   respawn_X_After: -600
   respawn_Y_After: 450
-  collider: {fileID: 1974661902}
+  boxCollider: {fileID: 1974661902}
 --- !u!1 &1980024012
 GameObject:
   m_ObjectHideFlags: 0
@@ -11907,7 +11907,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1980024016}
-  collider: {fileID: 1980024014}
+  boxCollider: {fileID: 1980024014}
   reverse: 1
   x: 1440
   y: 3

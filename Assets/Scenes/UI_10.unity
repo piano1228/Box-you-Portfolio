@@ -1199,7 +1199,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 281984669}
-  collider: {fileID: 281984667}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -1839,7 +1839,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1644630069}
-  collider: {fileID: 1644630067}
+  boxCollider: {fileID: 1644630067}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -2050,7 +2050,7 @@ MonoBehaviour:
   respawn_Y_Before: -450
   respawn_X_After: -120
   respawn_Y_After: -450
-  collider: {fileID: 445959032}
+  boxCollider: {fileID: 445959032}
 --- !u!1 &459181249
 GameObject:
   m_ObjectHideFlags: 0
@@ -2570,7 +2570,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 495889466}
-  collider: {fileID: 495889464}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -3370,7 +3370,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 796054200}
-  collider: {fileID: 796054198}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -3520,7 +3520,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 798795125}
-  collider: {fileID: 798795123}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -4113,7 +4113,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 831401725}
-  collider: {fileID: 831401723}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -5044,7 +5044,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1030100351}
-  collider: {fileID: 1030100349}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -5733,7 +5733,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1058654313}
-  collider: {fileID: 1058654311}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -6064,7 +6064,7 @@ MonoBehaviour:
   respawn_Y_Before: -450
   respawn_X_After: -120
   respawn_Y_After: -450
-  collider: {fileID: 1074878706}
+  boxCollider: {fileID: 1074878706}
 --- !u!1 &1148700808
 GameObject:
   m_ObjectHideFlags: 0
@@ -6416,7 +6416,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1252891577}
-  collider: {fileID: 1252891575}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -6756,7 +6756,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   createImage: {fileID: 392638966}
-  collider: {fileID: 392638965}
+  boxCollider: {fileID: 392638965}
   create_X_1: 720
   create_Y_1: 2
   create_X_2: 0
@@ -7775,7 +7775,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1472477684}
-  collider: {fileID: 1472477682}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -8093,7 +8093,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1889142560}
-  collider: {fileID: 1889142558}
+  boxCollider: {fileID: 1889142558}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -9240,7 +9240,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   createImage: {fileID: 1262440325}
-  collider: {fileID: 1262440322}
+  boxCollider: {fileID: 1262440322}
   create_X_1: 480
   create_Y_1: 2
   create_X_2: 0
@@ -9361,7 +9361,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1754929878}
-  collider: {fileID: 1754929876}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -9893,7 +9893,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1802706386}
-  collider: {fileID: 1802706384}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
@@ -10632,7 +10632,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1920305243}
-  collider: {fileID: 1920305241}
+  boxCollider: {fileID: 0}
   reverseUp: 0
   reverseDown: 0
   upperLimit: 1
