@@ -25,8 +25,7 @@ public class ScreenShotCapturer : MonoBehaviour
 
     private void Update()
     {
-        // SƒL[‚ª‰Ÿ‚³‚ê‚½‚ç
-        if (Input.GetKeyDown(KeyCode.S))
+        if (Input.GetKeyDown(KeyCode.Y))
         {
             CaptureScreenShot();
         }

@@ -356,18 +356,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 50415022}
   boxCollider: {fileID: 0}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 3
-  lowerLimitIndex: 6
-  upperI: 0
-  lowerI: 0
-  x: -860
-  y: 0
+  obuject_X: 0
+  obuject_Y: 0
+  upLimitIndex: 0
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!114 &50415022
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1359,18 +1352,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 298652882}
   boxCollider: {fileID: 0}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 3
-  lowerLimitIndex: 6
-  upperI: 0
-  lowerI: 0
-  x: -860
-  y: 0
+  obuject_X: 0
+  obuject_Y: 0
+  upLimitIndex: 0
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!114 &298652882
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2433,18 +2419,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 472714436}
   boxCollider: {fileID: 0}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 3
-  lowerLimitIndex: 6
-  upperI: 0
-  lowerI: 0
-  x: -860
-  y: 0
+  obuject_X: 0
+  obuject_Y: 0
+  upLimitIndex: 0
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!114 &472714436
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2926,18 +2905,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 594449848}
   boxCollider: {fileID: 0}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 3
-  lowerLimitIndex: 6
-  upperI: 0
-  lowerI: 0
-  x: -860
-  y: 0
+  obuject_X: 0
+  obuject_Y: 0
+  upLimitIndex: 0
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!114 &594449848
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3213,18 +3185,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 674284130}
   boxCollider: {fileID: 0}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 3
-  lowerLimitIndex: 6
-  upperI: 0
-  lowerI: 0
-  x: -860
-  y: 0
+  obuject_X: 0
+  obuject_Y: 0
+  upLimitIndex: 0
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!114 &674284130
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4175,18 +4140,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 896137401}
   boxCollider: {fileID: 0}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 3
-  lowerLimitIndex: 6
-  upperI: 0
-  lowerI: 0
-  x: -860
-  y: 0
+  obuject_X: 0
+  obuject_Y: 0
+  upLimitIndex: 0
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!114 &896137401
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5490,18 +5448,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1041724724}
   boxCollider: {fileID: 0}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 3
-  lowerLimitIndex: 6
-  upperI: 0
-  lowerI: 0
-  x: -860
-  y: 0
+  obuject_X: 0
+  obuject_Y: 0
+  upLimitIndex: 0
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!114 &1041724724
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6469,18 +6420,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 528771632}
   boxCollider: {fileID: 528771630}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 2
-  lowerLimitIndex: 1
-  upperI: 0
-  lowerI: 0
-  x: -360
-  y: 0
+  obuject_X: -360
+  obuject_Y: 0
+  upLimitIndex: 2
+  downLimitIndex: 1
   addY: 180
-  interval: 0
 --- !u!4 &1127140856
 Transform:
   m_ObjectHideFlags: 0
@@ -7109,18 +7053,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1252535213}
   boxCollider: {fileID: 0}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 3
-  lowerLimitIndex: 6
-  upperI: 0
-  lowerI: 0
-  x: -860
-  y: 0
+  obuject_X: 0
+  obuject_Y: 0
+  upLimitIndex: 0
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!114 &1252535213
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7517,18 +7454,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1283194516}
   boxCollider: {fileID: 0}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 3
-  lowerLimitIndex: 6
-  upperI: 0
-  lowerI: 0
-  x: -860
-  y: 0
+  obuject_X: 0
+  obuject_Y: 0
+  upLimitIndex: 0
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!114 &1283194516
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7667,18 +7597,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1296913732}
   boxCollider: {fileID: 0}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 3
-  lowerLimitIndex: 6
-  upperI: 0
-  lowerI: 0
-  x: -860
-  y: 0
+  obuject_X: 0
+  obuject_Y: 0
+  upLimitIndex: 0
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!114 &1296913732
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7900,18 +7823,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1537157402}
   boxCollider: {fileID: 1537157400}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 1
-  lowerLimitIndex: 3
-  upperI: 0
-  lowerI: 0
-  x: -840
-  y: 360
+  obuject_X: -840
+  obuject_Y: 360
+  upLimitIndex: 1
+  downLimitIndex: 3
   addY: 180
-  interval: 0
 --- !u!1 &1363233078
 GameObject:
   m_ObjectHideFlags: 0
@@ -8636,18 +8552,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1471322319}
   boxCollider: {fileID: 0}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 3
-  lowerLimitIndex: 6
-  upperI: 0
-  lowerI: 0
-  x: -860
-  y: 0
+  obuject_X: 0
+  obuject_Y: 0
+  upLimitIndex: 0
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!114 &1471322319
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8822,18 +8731,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1491102689}
   boxCollider: {fileID: 0}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 3
-  lowerLimitIndex: 6
-  upperI: 0
-  lowerI: 0
-  x: -860
-  y: 0
+  obuject_X: 0
+  obuject_Y: 0
+  upLimitIndex: 0
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!114 &1491102689
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11081,18 +10983,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1517338957}
   boxCollider: {fileID: 1517338955}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 4
-  lowerLimitIndex: 0
-  upperI: 0
-  lowerI: 0
-  x: 840
-  y: -540
+  obuject_X: 840
+  obuject_Y: -540
+  upLimitIndex: 4
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!4 &1927986692
 Transform:
   m_ObjectHideFlags: 0

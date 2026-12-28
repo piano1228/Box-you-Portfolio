@@ -369,18 +369,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 75711129}
   boxCollider: {fileID: 0}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 3
-  lowerLimitIndex: 6
-  upperI: 0
-  lowerI: 0
-  x: -860
-  y: 0
+  obuject_X: 0
+  obuject_Y: 0
+  upLimitIndex: 0
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!114 &75711129
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -519,18 +512,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 79606603}
   boxCollider: {fileID: 0}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 3
-  lowerLimitIndex: 6
-  upperI: 0
-  lowerI: 0
-  x: -860
-  y: 0
+  obuject_X: 0
+  obuject_Y: 0
+  upLimitIndex: 0
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!114 &79606603
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1714,18 +1700,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 433135478}
   boxCollider: {fileID: 0}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 3
-  lowerLimitIndex: 6
-  upperI: 0
-  lowerI: 0
-  x: -860
-  y: 0
+  obuject_X: 0
+  obuject_Y: 0
+  upLimitIndex: 0
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!114 &433135478
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1863,18 +1842,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 459435886}
   boxCollider: {fileID: 0}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 3
-  lowerLimitIndex: 6
-  upperI: 0
-  lowerI: 0
-  x: -860
-  y: 0
+  obuject_X: 0
+  obuject_Y: 0
+  upLimitIndex: 0
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!114 &459435886
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2640,18 +2612,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 740848655}
   boxCollider: {fileID: 0}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 3
-  lowerLimitIndex: 6
-  upperI: 0
-  lowerI: 0
-  x: -860
-  y: 0
+  obuject_X: 0
+  obuject_Y: 0
+  upLimitIndex: 0
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!114 &740848655
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2790,18 +2755,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 782342224}
   boxCollider: {fileID: 0}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 3
-  lowerLimitIndex: 6
-  upperI: 0
-  lowerI: 0
-  x: -860
-  y: 0
+  obuject_X: 0
+  obuject_Y: 0
+  upLimitIndex: 0
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!114 &782342224
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3564,18 +3522,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1033094263}
   boxCollider: {fileID: 0}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 3
-  lowerLimitIndex: 6
-  upperI: 0
-  lowerI: 0
-  x: -860
-  y: 0
+  obuject_X: 0
+  obuject_Y: 0
+  upLimitIndex: 0
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!114 &1033094263
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3714,18 +3665,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1109493162}
   boxCollider: {fileID: 0}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 3
-  lowerLimitIndex: 6
-  upperI: 0
-  lowerI: 0
-  x: -860
-  y: 0
+  obuject_X: 0
+  obuject_Y: 0
+  upLimitIndex: 0
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!114 &1109493162
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4560,7 +4504,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1821412922}
         m_TargetAssemblyTypeName: YellowTutorialAnimation, Assembly-CSharp
-        m_MethodName: OnClickYellowTutorialOpenAnimation
+        m_MethodName: OnClickTutorialOpenAnimation
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -4572,7 +4516,7 @@ MonoBehaviour:
         m_CallState: 2
       - m_Target: {fileID: 1821412922}
         m_TargetAssemblyTypeName: YellowTutorialAnimation, Assembly-CSharp
-        m_MethodName: OnClickYellowTutorialCloseAnimation
+        m_MethodName: OnClickTutorialCloseAnimation
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -4938,18 +4882,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1362740338}
   boxCollider: {fileID: 0}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 3
-  lowerLimitIndex: 6
-  upperI: 0
-  lowerI: 0
-  x: -860
-  y: 0
+  obuject_X: 0
+  obuject_Y: 0
+  upLimitIndex: 0
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!114 &1362740338
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5087,18 +5024,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1428212961}
   boxCollider: {fileID: 0}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 3
-  lowerLimitIndex: 6
-  upperI: 0
-  lowerI: 0
-  x: -860
-  y: 0
+  obuject_X: 0
+  obuject_Y: 0
+  upLimitIndex: 0
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!114 &1428212961
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5237,18 +5167,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1452040487}
   boxCollider: {fileID: 0}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 3
-  lowerLimitIndex: 6
-  upperI: 0
-  lowerI: 0
-  x: -860
-  y: 0
+  obuject_X: 0
+  obuject_Y: 0
+  upLimitIndex: 0
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!114 &1452040487
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6715,18 +6638,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scaffold: {fileID: 1808836347}
   boxCollider: {fileID: 0}
-  reverseUp: 0
-  reverseDown: 0
-  upperLimit: 1
-  lowerLimit: 1
-  upperLimitIndex: 3
-  lowerLimitIndex: 6
-  upperI: 0
-  lowerI: 0
-  x: -860
-  y: 0
+  obuject_X: 0
+  obuject_Y: 0
+  upLimitIndex: 0
+  downLimitIndex: 0
   addY: 180
-  interval: 0
 --- !u!114 &1808836347
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6931,16 +6847,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90494bff05d97bf40b7fc4801908bb22, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  tutrialUI_01: {fileID: 1729428187}
-  collider1: {fileID: 1729428183}
+  tutorialUI: {fileID: 1729428187}
+  boxCollider: {fileID: 1729428183}
+  TutorialUI_X: 1920
+  TutorialUI_Y: 720
   interval: 0.01
-  delay: 0.5
-  originX: 0
-  originY: 2
-  jumpTutorial_X_1: 1920
-  jumpTutorial_Y_1: 2
-  jumpTutorial_X_2: 1920
-  jumpTutorial_Y_2: 720
 --- !u!4 &1821412923
 Transform:
   m_ObjectHideFlags: 0
