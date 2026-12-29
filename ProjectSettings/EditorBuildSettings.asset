@@ -5,18 +5,6 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 0
-    path: Assets/Scenes/UIEffect.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
-  - enabled: 0
-    path: Assets/Scenes/DOTween_01.unity
-    guid: bc264550b4b37c44a86e6ea874a71216
-  - enabled: 0
-    path: Assets/Scenes/DOTween_00.unity
-    guid: 7d03966ac46e80240a6d8baa416c62eb
-  - enabled: 0
-    path: Assets/Scenes/UI_move.unity
-    guid: c385afb17e71be442a346a4f11237b36
   - enabled: 1
     path: Assets/Scenes/UI_-02.unity
     guid: 4be33c8d96c9f9448a856843cd3dc854
