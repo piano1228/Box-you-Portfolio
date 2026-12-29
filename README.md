@@ -4,6 +4,10 @@ https://github.com/piano1228/Box-you-Portfolio/issues/1
 ソースコードは
 Asset/Script内にあり、機能ごとにフォルダ分けを行っています。
 
+ソースコードの工夫点
+
+ボタンにマウスが当たっているとわかる設計、世界観に合ったプレイヤーの無機質な動き、シーン遷移を感じさせない設計にこだわりました。
+
 フォルダ
 
 AudioController				音の制御管理
